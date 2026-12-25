@@ -2,43 +2,51 @@
 
 **English** | [中文](./README.zh-CN.md)
 
-A calm, warm Obsidian theme made for long reading and writing sessions. Serif note text, soft neutral surfaces, and a single terracotta accent.
+A warm Obsidian theme for reading and writing, built on [Baseline](https://github.com/aaaaalexis/obsidian-baseline). Start with a quiet sheet of warm grey paper, or turn off the grain and keep a single flowering branch in the corner.
+
+| Antique × Osmanthus | Plain × Cherry blossom | Blue fleck × Iris | Cotton × Plum blossom |
+| :---: | :---: | :---: | :---: |
+| [![osmanthus](./paper-osmanthus.jpg)](./paper-osmanthus.jpg) | [![cherry](./paper-cherry.jpg)](./paper-cherry.jpg) | [![iris](./paper-iris.jpg)](./paper-iris.jpg) | [![plum](./paper-plum.jpg)](./paper-plum.jpg) |
+
+*Open any image for a closer look. These sample notes were rendered in a browser with the 1.4.0 theme. The text and footer labels are part of the examples.*
+
+## Install 1.4.0
+
+Requires Obsidian 1.13.4 or later.
+
+1. Download [theme.css](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/theme.css) and [manifest.json](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/manifest.json) from the main branch. If the browser shows the source, save each file under its original name.
+2. Place both files directly in `.obsidian/themes/AbsolutelyBaseline/` inside your vault. Back up any local edits before replacing existing files.
+3. Reload Obsidian and select **AbsolutelyBaseline** under **Settings → Appearance → Themes**.
+
+The defaults work without a plugin. To customise the paper and flowers, install and enable [Style Settings](https://github.com/mgmeyers/obsidian-style-settings), then open **Style Settings → AbsolutelyBaseline · Paper Surface**.
+
+## Paper and flowers
+
+| To get this look | Choose these settings |
+| --- | --- |
+| Change the paper | Pick Book, Cotton, Vellum, Blue fleck, Antique or Osmanthus under **Paper stock**. Grain intensity defaults to 0.72. |
+| Flowers on a plain background | Choose Plain, then select Osmanthus, Cherry blossom, Iris or Plum blossom. |
+| Paper without flowers | Set **Flower decoration** to Off. Automatic adds flowers only to the Osmanthus stock. |
+| Keep flowers visible as you scroll | Choose Fixed corners or Fixed top right. Choose Scroll with note to let the branch move out of view. |
+| A plain page | Choose Plain and set **Flower decoration** to Off. |
+
+If changing stocks has no effect, check **Disable paper texture**. It overrides the stock selection but leaves explicitly selected flowers visible.
+
+## Workspace
+
+The active Markdown tab, header and note share a continuous paper surface in reading and editing views. Sidebars and the status bar stay plain. Changing paper or flowers preserves fonts, line spacing and colours. Print and forced colours hide both the grain and the flowers.
 
 | Light | Dark |
 | :---: | :---: |
-| [![AbsolutelyBaseline in light mode](./screenshot-light.jpg)](./Fig1.jpg) | [![AbsolutelyBaseline in dark mode](./screenshot-dark.jpg)](./Fig2.jpg) |
+| [![Light workspace](./screenshot-light.jpg)](./Fig1.jpg) | [![Dark workspace](./screenshot-dark.jpg)](./Fig2.jpg) |
 
-*Click either screenshot to open it full size.*
+Off-white and charcoal surfaces share a terracotta accent. Notes and headings use a system serif stack, the interface uses sans-serif type, and code uses monospace. Style Settings also offers Baseline, Fusion, Cupertino, macOS, Classic and Minimal layouts.
 
-> Prefer frosted glass? [AbsolutelyGlass](https://github.com/dingye0604/AbsolutelyGlass) is built on this theme and adds translucent panels, plus optional native Acrylic on Windows 11.
-
-## Install
-
-**From Obsidian** — Settings → Appearance → Themes → Manage, search for **AbsolutelyBaseline**, then **Install and use**.
-
-**By hand** — download `manifest.json` and `theme.css` from the [latest release](https://github.com/dingye0604/AbsolutelyBaseline/releases/latest), put both in `<your-vault>/.obsidian/themes/AbsolutelyBaseline/`, and reload Obsidian.
-
-## What it changes
-
-**Warm, low-contrast surfaces.** Off-white `#f9f9f7` in light mode, a soft charcoal `#2d2d2b` in dark, with a terracotta accent (`#cc7d5e`) for links, tags and highlights. Easy to sit in front of for hours.
-
-**Serif note text.** Instrument Serif for note text and headings, your system's sans-serif for the interface, monospace for code. Line height and heading sizes are set for reading, not for fitting as much as possible on screen.
-
-**Code colours that match.** Separate light and dark palettes for syntax highlighting, chosen to stay readable on warm backgrounds instead of the usual cold blue-grey.
-
-**Paper surface.** In [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) → **AbsolutelyBaseline · Paper Surface**, choose Book (default), Cotton, Vellum, Blue fleck, Antique, Osmanthus or Plain. Adjust grain intensity with the slider. The existing Disable paper texture switch overrides the selection. Paper continues through the active Markdown tab and header. Sidebars and the status bar stay plain. Choose Off, Osmanthus, Cherry blossom, Iris or Plum blossom on any stock, including Plain. Automatic decorates only the Osmanthus preset. Use fixed diagonal corners, fixed top right or scroll with note. Fonts, spacing and theme colors stay unchanged. Print and forced colors omit the surface.
-
-Everything else — workspace layouts, callouts, tables, mobile behaviour, every animation — comes from [Baseline](https://github.com/aaaaalexis/obsidian-baseline) untouched. If you like how this theme *behaves*, that is Baseline's doing.
-
-## Optional: other layouts
-
-Install [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) and you can switch between the workspace layouts Baseline ships with — Baseline, Fusion, Cupertino, macOS, Classic and Minimal. The colour and typography stay the same either way.
+For translucent panels, see the separate [AbsolutelyGlass](https://github.com/dingye0604/AbsolutelyGlass) theme.
 
 ## Credits
 
-Most of what you see is not ours.
-
-- **[Baseline](https://github.com/aaaaalexis/obsidian-baseline)** by [aaaaalexis](https://github.com/aaaaalexis) — MIT. Every layout, component and animation. AbsolutelyBaseline replaces its colour and typography systems and nothing else.
+- **[Baseline](https://github.com/aaaaalexis/obsidian-baseline)** by [aaaaalexis](https://github.com/aaaaalexis) provides the workspace layouts, components and animations under the MIT licence.
 - **Instrument Serif** — Copyright 2022 The Instrument Serif Project Authors, by Rodrigo Fuenzalida and Jordan Egstad. SIL Open Font License 1.1, bundled inside `theme.css`.
 - **Inter** — by Rasmus Andersson, SIL Open Font License 1.1. Referenced by name; it ships with Obsidian.
 

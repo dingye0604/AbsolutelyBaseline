@@ -2,43 +2,51 @@
 
 [English](./README.md) | **中文**
 
-一个安静、暖调的 Obsidian 主题，为长时间阅读和写作而做。衬线正文、柔和的中性底色，只有一处陶土色的强调色。
+给 Obsidian 换一张写字的纸。AbsolutelyBaseline 在 [Baseline](https://github.com/aaaaalexis/obsidian-baseline) 的布局上加入暖色底、衬线正文和陶土色点缀。默认是一张没有花的暖灰书纸，喜欢留白也可以关掉纸纹，只在页角留一枝花。
+
+| 泛黄旧纸 × 桂花 | 无纸张 × 樱花 | 青蓝纤维 × 鸢尾花 | 原色棉纸 × 梅花 |
+| :---: | :---: | :---: | :---: |
+| [![桂花落在书里](./paper-osmanthus.jpg)](./paper-osmanthus.jpg) | [![春日来信](./paper-cherry.jpg)](./paper-cherry.jpg) | [![雨后的鸢尾](./paper-iris.jpg)](./paper-iris.jpg) | [![小寒记事](./paper-plum.jpg)](./paper-plum.jpg) |
+
+*点击查看大图。四篇短笺由浏览器加载 1.4.0 主题样式渲染，示例文字和页脚用于展示搭配。*
+
+## 安装 1.4.0
+
+需要 Obsidian 1.13.4 或更高版本。
+
+1. 从本仓库的 main 分支下载 [theme.css](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/theme.css) 和 [manifest.json](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/manifest.json)。如果浏览器显示源码，请另存为同名文件。
+2. 在笔记库中创建 `.obsidian/themes/AbsolutelyBaseline/`，把两个文件放在这一层。更新时先备份本地改动，再替换同名文件。
+3. 重新加载 Obsidian，在 **设置 → 外观 → 主题** 中选择 **AbsolutelyBaseline**。
+
+默认样式无需插件。要换纸或选花，请安装并启用 [Style Settings](https://github.com/mgmeyers/obsidian-style-settings)，打开 **Style Settings → AbsolutelyBaseline · Paper Surface**。
+
+## 纸张与花饰
+
+| 想要的效果 | 设置方法 |
+| --- | --- |
+| 换一张纸 | 在「纸张类型」中选暖灰书纸、原色棉纸、细腻素纸、青蓝纤维、泛黄旧纸或桂花笺。用「纸纹强度」调节深浅，默认 0.72。 |
+| 只留花枝 | 纸张选「无纸张」，花饰选桂花、樱花、鸢尾花或梅花。 |
+| 只留纸纹 | 花饰选「不加花」。默认的「跟随纸张」仅在桂花笺上自动显示桂花。 |
+| 翻页时仍看得见花 | 花枝布局选「对角固定」或「右上固定」。希望花枝随文字移出画面时，选「随文滚动」。 |
+| 恢复纯色 | 纸张选「无纸张」，花饰选「不加花」。 |
+
+如果换纸后看不到纹理，先检查「关闭类纸质感」是否开启。这个开关优先于纸张选择，手动指定的花饰仍可显示。
+
+## 工作区
+
+纸纹从当前 Markdown 标签延伸到页头和正文，阅读与编辑模式都能看到。侧栏和状态栏保持纯色。切换纸张或花饰不改变字体、行距和配色。打印和强制颜色模式下会隐藏纸纹与花饰。
 
 | 浅色 | 深色 |
 | :---: | :---: |
-| [![AbsolutelyBaseline 浅色](./screenshot-light.jpg)](./Fig1.jpg) | [![AbsolutelyBaseline 深色](./screenshot-dark.jpg)](./Fig2.jpg) |
+| [![浅色工作区](./screenshot-light.jpg)](./Fig1.jpg) | [![深色工作区](./screenshot-dark.jpg)](./Fig2.jpg) |
 
-*点击任一张可查看原尺寸。*
+浅色以米白为底，深色以炭灰为底。正文和标题优先使用系统衬线字体，界面使用无衬线字体，代码使用等宽字体。通过 Style Settings 还可切换 Baseline、Fusion、Cupertino、macOS、Classic 和 Minimal 等布局。
 
-> 想要磨砂玻璃？[AbsolutelyGlass](https://github.com/dingye0604/AbsolutelyGlass) 建立在本主题之上，追加半透明面板，并可在 Windows 11 上启用原生 Acrylic。
-
-## 安装
-
-**在 Obsidian 里装**——设置 → 外观 → 主题 → 管理，搜索 **AbsolutelyBaseline**，点「安装并使用」。
-
-**手动装**——从[最新 release](https://github.com/dingye0604/AbsolutelyBaseline/releases/latest) 下载 `manifest.json` 和 `theme.css`，放进 `<你的库>/.obsidian/themes/AbsolutelyBaseline/`，然后重启 Obsidian。
-
-## 它改了什么
-
-**暖色、低对比的表面。** 浅色模式是米白 `#f9f9f7`，深色是柔和的炭灰 `#2d2d2b`，链接、标签和高亮使用陶土色 `#cc7d5e`。适合长时间面对。
-
-**衬线正文。** 正文与标题使用 Instrument Serif，界面使用系统无衬线字体，代码使用等宽字体。行高和标题字号是按阅读调的，不是按「一屏塞下最多内容」调的。
-
-**配得上的代码配色。** 深浅色各一套语法高亮配色，在暖色底上保持可读，而不是常见的冷蓝灰。
-
-**类纸正文。** 在 [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) → **AbsolutelyBaseline · Paper Surface** 中，选择暖灰书纸（默认）、原色棉纸、细腻素纸、青蓝纤维、泛黄旧纸、桂花笺或无纸张。可调纸纹强度。原有「关闭类纸质感」开关优先于纸张选择。纸纹延伸至当前 Markdown 标签和页头，侧栏与状态栏保持纯色。花饰可选关闭、桂花、樱花、鸢尾花或梅花，适用于所有纸张和无纸张背景。默认跟随纸张，仅桂花笺自动带花。布局可选对角固定、右上固定或随文滚动。保留原字体、行距和配色，打印及强制颜色模式不加纸纹。
-
-其余的一切——工作区布局、标注块、表格、移动端行为、每一处动画——都原样来自 [Baseline](https://github.com/aaaaalexis/obsidian-baseline)。如果你喜欢这个主题的**行为**，那是 Baseline 的功劳。
-
-## 可选：其他布局
-
-安装 [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) 后，可以在 Baseline 自带的工作区布局之间切换——Baseline、Fusion、Cupertino、macOS、Classic 和 Minimal。无论选哪个，配色与排版都不变。
+喜欢半透明面板，也可以看看独立主题 [AbsolutelyGlass](https://github.com/dingye0604/AbsolutelyGlass)。
 
 ## 致谢
 
-你看到的大部分不是我们的工作。
-
-- **[Baseline](https://github.com/aaaaalexis/obsidian-baseline)**，作者 [aaaaalexis](https://github.com/aaaaalexis)，MIT 许可。全部布局、组件与动画。AbsolutelyBaseline 只替换了它的配色与排版系统，别的没动。
+- **[Baseline](https://github.com/aaaaalexis/obsidian-baseline)** 由 [aaaaalexis](https://github.com/aaaaalexis) 开发，采用 MIT 许可，提供工作区布局、组件与动画。
 - **Instrument Serif**——Copyright 2022 The Instrument Serif Project Authors，设计者 Rodrigo Fuenzalida 与 Jordan Egstad。SIL Open Font License 1.1，内嵌于 `theme.css`。
 - **Inter**——作者 Rasmus Andersson，SIL Open Font License 1.1。仅按名称引用，随 Obsidian 分发。
 
