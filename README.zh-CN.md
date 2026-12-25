@@ -26,6 +26,8 @@
 
 **配得上的代码配色。** 深浅色各一套语法高亮配色，在暖色底上保持可读，而不是常见的冷蓝灰。
 
+**类纸正文扩展（内置）。** 中间 Markdown 阅读与编辑区叠加了无缝双层纸面微凹凸与细微纤维纹理，纸纹随正文同步滚动，同时保持侧边栏、弹窗、嵌入卡片、设置页与打印导出纯净无纹。配合 [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) 中的 **AbsolutelyBaseline · Paper Surface** 分组，可在「轻型书纸（默认）」「粗纹棉纸」「细腻素纸」间切换，精细调节粗糙度强度，或一键关闭恢复纯平背景。
+
 其余的一切——工作区布局、标注块、表格、移动端行为、每一处动画——都原样来自 [Baseline](https://github.com/aaaaalexis/obsidian-baseline)。如果你喜欢这个主题的**行为**，那是 Baseline 的功劳。
 
 ## 可选：其他布局

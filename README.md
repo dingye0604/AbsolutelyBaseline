@@ -26,6 +26,8 @@ A calm, warm Obsidian theme made for long reading and writing sessions. Serif no
 
 **Code colours that match.** Separate light and dark palettes for syntax highlighting, chosen to stay readable on warm backgrounds instead of the usual cold blue-grey.
 
+**Tactile book-paper surface (built-in extension).** The center reading and editing panes carry a subtle, seamless dual-layer paper tooth and pulp texture that scrolls with the text while leaving sidebars, popovers, embeds, settings, and print output flat. With [Style Settings](https://github.com/mgmeyers/obsidian-style-settings), look for **AbsolutelyBaseline · Paper Surface** to switch between *Uncoated book paper* (default), *Rough cotton paper*, and *Fine vellum*, adjust grain intensity, or turn it off completely.
+
 Everything else — workspace layouts, callouts, tables, mobile behaviour, every animation — comes from [Baseline](https://github.com/aaaaalexis/obsidian-baseline) untouched. If you like how this theme *behaves*, that is Baseline's doing.
 
 ## Optional: other layouts
