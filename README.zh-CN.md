@@ -8,9 +8,9 @@
 | :---: | :---: | :---: | :---: |
 | [![桂花落在书里](./paper-osmanthus.jpg)](./paper-osmanthus.jpg) | [![春日来信](./paper-cherry.jpg)](./paper-cherry.jpg) | [![雨后的鸢尾](./paper-iris.jpg)](./paper-iris.jpg) | [![小寒记事](./paper-plum.jpg)](./paper-plum.jpg) |
 
-*点击查看大图。四篇短笺由浏览器加载 1.4.0 主题样式渲染，示例文字和页脚用于展示搭配。*
+*点击查看大图。四篇短笺由浏览器加载主题样式渲染，示例文字和页脚用于展示搭配。*
 
-## 安装 1.4.0
+## 从 main 分支安装 1.1.0
 
 需要 Obsidian 1.13.4 或更高版本。
 

@@ -8,9 +8,9 @@ A warm Obsidian theme for reading and writing, built on [Baseline](https://githu
 | :---: | :---: | :---: | :---: |
 | [![osmanthus](./paper-osmanthus.jpg)](./paper-osmanthus.jpg) | [![cherry](./paper-cherry.jpg)](./paper-cherry.jpg) | [![iris](./paper-iris.jpg)](./paper-iris.jpg) | [![plum](./paper-plum.jpg)](./paper-plum.jpg) |
 
-*Open any image for a closer look. These sample notes were rendered in a browser with the 1.4.0 theme. The text and footer labels are part of the examples.*
+*Open any image for a closer look. These sample notes were rendered in a browser with the theme stylesheet. The text and footer labels are part of the examples.*
 
-## Install 1.4.0
+## Install 1.1.0 from main
 
 Requires Obsidian 1.13.4 or later.
 
