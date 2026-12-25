@@ -10,11 +10,11 @@ A warm Obsidian theme for reading and writing, built on [Baseline](https://githu
 
 *Open any image for a closer look. These sample notes were rendered in a browser with the theme stylesheet. The text and footer labels are part of the examples.*
 
-## Install 1.1.0 from main
+## Install 1.1.1
 
 Requires Obsidian 1.13.4 or later.
 
-1. Download [theme.css](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/theme.css) and [manifest.json](https://raw.githubusercontent.com/dingye0604/AbsolutelyBaseline/main/manifest.json) from the main branch. If the browser shows the source, save each file under its original name.
+1. Download [theme.css](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.1/theme.css) and [manifest.json](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.1/manifest.json) from [release 1.1.1](https://github.com/dingye0604/AbsolutelyBaseline/releases/tag/1.1.1).
 2. Place both files directly in `.obsidian/themes/AbsolutelyBaseline/` inside your vault. Back up any local edits before replacing existing files.
 3. Reload Obsidian and select **AbsolutelyBaseline** under **Settings → Appearance → Themes**.
 
