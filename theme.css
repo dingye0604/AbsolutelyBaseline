@@ -3727,6 +3727,62 @@ body:is(.ab-paper-scroll, .ab-paper-top):is(.theme-light, .theme-dark) .workspac
 }
 
 @media screen and (forced-colors: none) {
+  /* Harmonize flat workspace chrome (sidebars, ribbon, titlebar, tab strip) with the active
+     paper stock's tone and intensity while keeping chrome surfaces strictly solid/untextured. */
+  body.theme-light:not(.ab-paper-disabled, .ab-paper-plain) {
+    --ab-chrome-base: #f4f2ef;
+    --ab-chrome-alt-mix: #2d2d2b;
+    --ab-chrome-tint: #ccc7bf;
+    --ab-chrome-mix: clamp(0%, calc(var(--ab-paper-strength) * 100%), 100%);
+    --ab-chrome-bg: color-mix(in srgb, var(--ab-chrome-tint) var(--ab-chrome-mix), var(--ab-chrome-base));
+    --background-secondary: var(--ab-chrome-bg);
+    --background-secondary-alt: color-mix(in srgb, var(--ab-chrome-bg) 95%, var(--ab-chrome-alt-mix));
+    --titlebar-background: var(--ab-chrome-bg);
+    --titlebar-background-focused: var(--ab-chrome-bg);
+    --ribbon-background: var(--ab-chrome-bg);
+    --tab-container-background: var(--ab-chrome-bg);
+  }
+  body.theme-light.ab-paper-cotton:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #dcd3c0;
+  }
+  body.theme-light.ab-paper-vellum:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #edeae4;
+    --ab-chrome-mix: clamp(0%, calc(var(--ab-paper-strength) * 55%), 100%);
+  }
+  body.theme-light.ab-paper-blue:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #dce0e5;
+  }
+  body.theme-light:is(.ab-paper-antique, .ab-paper-osmanthus):not(.ab-paper-disabled) {
+    --ab-chrome-tint: #eae0c8;
+  }
+
+  body.theme-dark:not(.ab-paper-disabled, .ab-paper-plain) {
+    --ab-chrome-base: #282826;
+    --ab-chrome-alt-mix: #f9f9f7;
+    --ab-chrome-tint: #21211f;
+    --ab-chrome-mix: clamp(0%, calc(var(--ab-paper-strength) * 76%), 100%);
+    --ab-chrome-bg: color-mix(in srgb, var(--ab-chrome-tint) var(--ab-chrome-mix), var(--ab-chrome-base));
+    --background-secondary: var(--ab-chrome-bg);
+    --background-secondary-alt: color-mix(in srgb, var(--ab-chrome-bg) 93%, var(--ab-chrome-alt-mix));
+    --titlebar-background: var(--ab-chrome-bg);
+    --titlebar-background-focused: var(--ab-chrome-bg);
+    --ribbon-background: var(--ab-chrome-bg);
+    --tab-container-background: var(--ab-chrome-bg);
+  }
+  body.theme-dark.ab-paper-cotton:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #25221c;
+  }
+  body.theme-dark.ab-paper-vellum:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #252523;
+    --ab-chrome-mix: clamp(0%, calc(var(--ab-paper-strength) * 55%), 100%);
+  }
+  body.theme-dark.ab-paper-blue:not(.ab-paper-disabled) {
+    --ab-chrome-tint: #212529;
+  }
+  body.theme-dark:is(.ab-paper-antique, .ab-paper-osmanthus):not(.ab-paper-disabled) {
+    --ab-chrome-tint: #28241c;
+  }
+
   /* Light mode photo stocks: minimal 3-layer stack (veil + subtle vignette + single WebP sheet). */
   body.theme-light:not(.ab-paper-disabled, .ab-paper-plain, .ab-paper-vellum) .workspace-split.mod-root {
     & .workspace-tabs:not(.mod-stacked) .workspace-tab-header.is-active[data-type="markdown"],
