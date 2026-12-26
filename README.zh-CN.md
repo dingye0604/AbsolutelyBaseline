@@ -10,11 +10,11 @@
 
 *点击查看大图。四篇短笺由浏览器加载主题样式渲染，示例文字和页脚用于展示搭配。*
 
-## 安装 1.1.1
+## 安装 1.1.2
 
 需要 Obsidian 1.13.4 或更高版本。
 
-1. 从 [1.1.1 发布页](https://github.com/dingye0604/AbsolutelyBaseline/releases/tag/1.1.1) 下载 [theme.css](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.1/theme.css) 和 [manifest.json](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.1/manifest.json)。
+1. 从 [1.1.2 发布页](https://github.com/dingye0604/AbsolutelyBaseline/releases/tag/1.1.2) 下载 [theme.css](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.2/theme.css) 和 [manifest.json](https://github.com/dingye0604/AbsolutelyBaseline/releases/download/1.1.2/manifest.json)。
 2. 在笔记库中创建 `.obsidian/themes/AbsolutelyBaseline/`，把两个文件放在这一层。更新时先备份本地改动，再替换同名文件。
 3. 重新加载 Obsidian，在 **设置 → 外观 → 主题** 中选择 **AbsolutelyBaseline**。
 
